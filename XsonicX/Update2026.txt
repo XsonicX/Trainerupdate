@@ -1,6 +1,6 @@
-<size>4397128</size>
+<size>4397790</size>
 <update1>https://raw.githubusercontent.com/XsonicX/Trainerupdate/refs/heads/master/XsonicX/FV2-XSONICX.XSONICX</update1>
-<update2>https://drive.usercontent.google.com/download?id=1-OXoPa-3nX0sun_GUdcAddsWTMHANmIr&export=download&authuser=0&confirm=t&uuid=8ba36a43-6d97-4e9d-9c42-ccb252dd8e54&at=AMrWOn0XjpLa8VALmhsHPhQpqMy7:1793564121274.FV2-XSONICX.XSONICX</update2>
+<update2>https://drive.usercontent.google.com/download?id=1-OXoPa-3nX0sun_GUdcAddsWTMHANmIr&export=download&authuser=0&confirm=t&uuid=8302d601-abc5-4f6a-b53d-4c2b905f5f35&at=AMrWOn3-vJcOezYC6XMvV5wYXn7S:1794435551524.FV2-XSONICX.XSONICX</update2>
 <update3>https://farmville2byxsonicx.com/2026/FV2-XSONICX.XSONICX</update3>
 <version>47.1.001</version>
 <news>
