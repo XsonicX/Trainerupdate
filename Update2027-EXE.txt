@@ -1,0 +1,13 @@
+<size>4397887</size>
+<update1>https://raw.githubusercontent.com/XsonicX/Trainerupdate/refs/heads/master/XsonicX/FV2-XSONICX.XSONICX</update1>
+<update2>https://drive.usercontent.google.com/download?id=1-OXoPa-3nX0sun_GUdcAddsWTMHANmIr&export=download&authuser=0&confirm=t&uuid=6bd86c80-d8d8-4486-bdc1-7b4667cd5520&at=AHZVoIOp16dGkDVsyUcVN43qFXvC:1798626812506.FV2-XSONICX.XSONICX</update2>
+<update3>https://farmville2byxsonicx.com/2026/FV2-XSONICX.XSONICX</update3>
+<version>47.2.001</version>
+<news>
+Fixed Option 1 and 2.
+Fixed Some others scripts.
+For 5€=30Days get all options x25,000X.
+Buy 1 Year for 40€ at Ko-fi Shop.
+Buy only 1 time the VIP 👑 Deluxe Version 50€, Get 50,000X and more Options. 
+Support my work 💖 with Ko-fi https://ko-fi.com/fv2xsonicxtrainer (Paypal,ApplePay,GooglePay,Multibanco) or Skrill.
+</news>
